@@ -1,0 +1,2 @@
+/Users/muhammadzammahsyari/Downloads/aplikasiku/build/.cxx/debug/5v2k5540/armeabi-v7a/CMakeFiles/edit_cache.dir
+/Users/muhammadzammahsyari/Downloads/aplikasiku/build/.cxx/debug/5v2k5540/armeabi-v7a/CMakeFiles/rebuild_cache.dir
